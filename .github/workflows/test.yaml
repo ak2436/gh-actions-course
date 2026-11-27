@@ -1,0 +1,15 @@
+name: Test Workflow
+on:
+  push:
+    branches:
+      - main
+jobs:
+  test-job-ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "This is a test job running on an Ubuntu runner."
+  test-job-windows:
+    runs-on: windows-latest
+    steps:
+      - run: echo "This is a test job running on a Windows runner."
+      
